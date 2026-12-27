@@ -1,0 +1,25 @@
+{
+  "name": "martapolishchuk_midterm",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./server/server.js",
+  "scripts": {
+    "dev": "nodemon ./server/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^4.18.2",
+      "axios": "^1.4.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.8",
+    "@babel/preset-env": "^7.25.8",
+    "babel-loader": "^9.2.1"
+  }
+}
+  
+
